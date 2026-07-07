@@ -24,6 +24,10 @@ function createGrids(size){
       // grid.style.backgroundColor = "white";
       grid.style.width = 700/size;
       grid.style.height =450/size;
+      grid.addEventListener('mouseenter', () => {
+        grid.style.backgroundColor = "grey";
+      });
+
       row.appendChild(grid);
     }
     container.appendChild(row);
