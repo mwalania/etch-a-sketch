@@ -1,6 +1,17 @@
 const container = document.querySelector('.container');
+const gridChoice = document.querySelector('.grid-choice');
 
-function createGrids(size){
+gridChoice.addEventListener('click', createGrids);
+
+function createGrids(){
+  const size = parseInt(prompt('Enter your desired grid size \n Between 1-100.'));
+  if(size < 1 || size > 100){
+    container.style.alignItems = "center";
+    container.style.justifyContent = "center";
+    container.textContent = "Size must be between 1 and 100.";
+    return;
+  }
+  container.textContent = "";
   for(let i=0; i<size; i++){
     const row = document.createElement('div');
     row.className = "row";
@@ -19,4 +30,4 @@ function createGrids(size){
   }
 
 }
-createGrids(2)
+// createGrids(2)
