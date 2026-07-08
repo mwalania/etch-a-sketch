@@ -35,3 +35,15 @@ function createGrids(size){
 
 }
 createGrids(16);
+
+gridChoice.addEventListener('click', () => {
+  const userChoice = parseInt(prompt('Enter your size choice:\n Between 1 and 100.'));
+
+  if(userChoice >=1 && userChoice <= 100){
+    createGrids(userChoice);
+  }else{
+    container.style.justifyContent = "center";
+    container.style.alignItems = "center";
+    container.textContent = "Grids should be between 1 and 100!"
+  }
+})
