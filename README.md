@@ -22,6 +22,15 @@ code .
 ```bash
 touch index.html
 ```
+## Project Structure
+```bash
+etch-a-sketch/
+├── index.html
+├── README.md
+├── script.js
+└── style.css
+```
+
 ## Technologies
 - HTML
 - CSS
